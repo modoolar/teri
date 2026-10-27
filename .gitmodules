@@ -1,0 +1,4 @@
+[submodule "l10n_rs"]
+	path = l10n_rs_v18
+	url = git@github.com:modoolar/l10n_rs_v18.git
+	branch = 18.0
