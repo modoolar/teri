@@ -1,1 +1,1 @@
-# teri
+# teri - modoolar
